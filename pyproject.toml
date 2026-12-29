@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-eyes-mcp"
+version = "0.1.0"
+description = "Opinionated Firecrawl jobs for AI agents: company briefs, pricing extraction and comparison, and page-change diffs, as an MCP server and CLI."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Rene Turcios" }]
+keywords = ["firecrawl", "mcp", "model-context-protocol", "web-scraping", "ai-agents", "competitive-intelligence"]
+dependencies = ["mcp>=1.9,<2"]
+
+[project.scripts]
+agent-eyes-mcp = "agent_eyes.server:main"
+agent-eyes = "agent_eyes.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/CloudCorpRecords/agent-eyes-mcp"
+Repository = "https://github.com/CloudCorpRecords/agent-eyes-mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_eyes"]
