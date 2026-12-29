@@ -1,0 +1,27 @@
+{
+  "url": "https://firecrawl.dev",
+  "title": "Firecrawl | Knowledge Infrastructure for AI Agents",
+  "markdown_chars": 61428,
+  "brief": {
+    "company_name": "Firecrawl",
+    "one_liner": "Firecrawl is the knowledge infrastructure to make your agents smarter.",
+    "products_or_services": [
+      "Search: Find information across the web",
+      "Scrape: Clean data from any page",
+      "Interact: Click, navigate, operate pages",
+      "Agent: Autonomous data gathering"
+    ],
+    "pricing": [
+      "1,000 free credits every month",
+      "Hobby plan: 2,500 credits",
+      "Standard plan: 3,500 credits",
+      "Growth plan: 4,000 credits",
+      "Scale plan: 5,000 credits"
+    ],
+    "target_customer": "Any organization needing live web data for applications like market research, lead enrichment, and competitive intelligence.",
+    "contact_emails": [
+      "help@firecrawl.com"
+    ]
+  },
+  "pricing_source_url": null
+}
