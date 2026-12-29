@@ -1,0 +1,70 @@
+{
+  "url": "https://firecrawl.dev",
+  "pricing_url": "https://www.firecrawl.dev/pricing",
+  "pricing_page_discovered": true,
+  "tiers": [
+    {
+      "name": "Free Plan",
+      "price": "$0/month",
+      "features": [
+        "500 searches or 1,000 pages scraped",
+        "2 concurrent requests",
+        "Low rate limits",
+        "2,500 extra credits per $5"
+      ]
+    },
+    {
+      "name": "Hobby",
+      "price": "$16/month",
+      "features": [
+        "7,500 searches or 15,000 pages scraped",
+        "5 concurrent requests",
+        "Basic support",
+        "3,000 extra credits per $5"
+      ]
+    },
+    {
+      "name": "Standard Recommended",
+      "price": "$83/month",
+      "features": [
+        "50,000 searches or 100,000 pages scraped",
+        "25 concurrent requests",
+        "Standard support",
+        "3,500 extra credits per $5"
+      ]
+    },
+    {
+      "name": "Growth",
+      "price": "$333/month",
+      "features": [
+        "250,000 searches or 500,000 pages scraped",
+        "50 concurrent requests",
+        "Priority support",
+        "4,000 extra credits per $5"
+      ]
+    },
+    {
+      "name": "Scale",
+      "price": "$599/month",
+      "features": [
+        "500,000 searches or 1,000,000 pages scraped",
+        "100 concurrent requests",
+        "Priority support",
+        "5,000 extra credits per $5"
+      ]
+    },
+    {
+      "name": "Enterprise",
+      "price": "Custom",
+      "features": [
+        "Custom credits",
+        "Custom concurrent requests",
+        "Dedicated support & SLA",
+        "Bulk discounts",
+        "Zero-data retention",
+        "SSO & advanced security"
+      ]
+    }
+  ],
+  "notes": "Prices shown are per month, billed annually. Effective December 21, 2026. Prices in USD."
+}
